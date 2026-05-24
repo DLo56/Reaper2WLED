@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# VS Code settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+venv/
+.env/
+
+# Windows specific
+*.bak
+*.tmp
+
+# Local/secret settings
+*.local.json
+
+# Ignore PowerShell history
+*.pshistory
+
+# Ignore URL shortcuts
+*.url
+
+# Ignore logs
+*.log
+
+# Ignore test output
+*.pytest_cache/
+
+# Ignore agent and Copilot customization
+.copilot/
+
+# Ignore memory and session files
+memories/
